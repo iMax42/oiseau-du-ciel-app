@@ -3,7 +3,16 @@
  "short_name": "L'oiseau",
  "start_url": "./",
  "scope": "./",
+ "description": "Vole, évite les pièges et échappe-toi du Roi des Cauchemars !",
+ "lang": "fr",
+ "categories": [
+  "games"
+ ],
  "display": "standalone",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
  "orientation": "portrait",
  "background_color": "#1B1650",
  "theme_color": "#1B1650",
